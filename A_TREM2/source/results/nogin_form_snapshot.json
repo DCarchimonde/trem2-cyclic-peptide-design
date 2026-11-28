@@ -1,0 +1,97 @@
+{
+  "source": {
+    "url": "https://noginai.com/challenge",
+    "resolved_url": "https://noginai.com/challenge",
+    "http_status": 200
+  },
+  "bytes": 25654,
+  "sha256": "65d4bd4e3e5443b7ad387d7a804e749dd1462684d7e7dbbff6243760ebdc2a2d",
+  "heading": "NOGIN AI前沿技术创新挑战赛",
+  "controls": [
+    {
+      "name": "teamName",
+      "type": "text",
+      "accept": null,
+      "multiple": false,
+      "maxlength": "150",
+      "html_required": true
+    },
+    {
+      "name": "leaderName",
+      "type": "text",
+      "accept": null,
+      "multiple": false,
+      "maxlength": "100",
+      "html_required": true
+    },
+    {
+      "name": "education",
+      "type": "text",
+      "accept": null,
+      "multiple": false,
+      "maxlength": "100",
+      "html_required": true
+    },
+    {
+      "name": "school",
+      "type": "text",
+      "accept": null,
+      "multiple": false,
+      "maxlength": "200",
+      "html_required": true
+    },
+    {
+      "name": "contact",
+      "type": "text",
+      "accept": null,
+      "multiple": false,
+      "maxlength": "150",
+      "html_required": true
+    },
+    {
+      "name": "biography",
+      "type": "textarea",
+      "accept": null,
+      "multiple": false,
+      "maxlength": "5000",
+      "html_required": true
+    },
+    {
+      "name": "proposal",
+      "type": "file",
+      "accept": ".pdf,.ppt,.pptx",
+      "multiple": false,
+      "maxlength": null,
+      "html_required": false
+    }
+  ],
+  "file_size_label_present_50_MB": true,
+  "links": [
+    "/",
+    "/platform",
+    "/pipeline",
+    "/challenge",
+    "/about",
+    "/join",
+    "/auth",
+    "/platform#oriGen",
+    "/platform#oriOmics",
+    "/platform#oriTal",
+    "/platform#oriAgent",
+    "/platform#htp",
+    "/news",
+    "/ai-x",
+    "/courses",
+    "mailto:bd@noginai.com"
+  ],
+  "terms_in_visible_page_text": {
+    "阿尔茨海默": false,
+    "TREM2": false,
+    "二硫键": false,
+    "氨基丁酸": false,
+    "甲基化": false,
+    "血脑屏障": false,
+    "原创": false,
+    "截止": false
+  }
+}

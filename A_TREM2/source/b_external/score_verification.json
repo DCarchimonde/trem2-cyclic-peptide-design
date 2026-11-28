@@ -1,0 +1,7 @@
+{
+  "fitted_explicit_sha256": "29efbaa6dbb27110a8bee724cdd8c3073e935bf42f30714d0bbc172a03481889",
+  "frozen_pairs_sha256": "c35bc14c0ae71ac2f73a2f4cc51a39d776e87b53546e19bea706647fdcd6f735",
+  "num_predictions": 12,
+  "recovery_vs_previous_max_abs_diff": 1.0639999999978444e-05,
+  "independent_scoring_max_abs_diff": 0.0
+}

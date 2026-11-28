@@ -1,0 +1,5 @@
+{
+  "pose_files_rerun": 15,
+  "baseline_molecular_pred_matches_first_at_6dp": true,
+  "max_abs_diff_pose_summary_first_and_recovered": 0.0
+}

@@ -1,0 +1,24 @@
+{
+  "center": [
+    45.09618669003337,
+    -4.392430126057834,
+    -1.3946863555752889
+  ],
+  "box": [
+    35.0,
+    32.0,
+    43.0
+  ],
+  "receptor_input_sha256": "5ea1082efc0f3101a523e2789c23ff5008505f544b9eecf3f2124e0a88b4ec84",
+  "prepared_receptor_sha256": "bd816b3e4da116bc288cacba49088de31f21c5e7711bd5fc7d4c4ec863351a82",
+  "seeds": [
+    3407,
+    2026,
+    123
+  ],
+  "smina_binary_sha256": "51ddc911695df49db5ff52d0826a580171bf9a6ebd30547f92d2f844f59ad739",
+  "exhaustiveness": 2,
+  "attempts": 15,
+  "valid": 15,
+  "failures": []
+}

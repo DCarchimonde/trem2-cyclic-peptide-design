@@ -1,0 +1,11 @@
+{
+  "inputs_sha256": {
+    "outputs/baseline/baseline.joblib": "fdf06238cd4ba7e27589fadb81601e4dcaa45e262fc34f1a20b839d9d410a9e8",
+    "outputs/baseline/split_assignments.csv": "60a22e93b8be202cffbb4df5f3b5b0907c7785174d13bc63f2b71f8f6341cb9d",
+    "scripts/run_baseline.py": "0f60ce809138b6c334cd829132b94957e1a5f576bacf29bca04fae69e4720de7"
+  },
+  "test_prediction_maxdiff": 8.881784197001252e-16,
+  "train_records": 5828,
+  "train_ring_disulfide": 0,
+  "train_nonzero_charge": 0
+}

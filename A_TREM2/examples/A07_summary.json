@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "run": "lead_poses_20261127_231743_623276_rbtt0y5k",
+  "stage": "poses",
+  "search": "lead_search_20261127_181941_585424_21e53h1o",
+  "shortlist_sha256": "a0d0530fb4e4a191720be4bfb1fae7f37b7fcfd84c8898792539728267bd23d4",
+  "attempted": 39,
+  "valid": 39,
+  "complete_candidates": 13,
+  "seeds": [
+    3407,
+    2026,
+    123
+  ],
+  "archived_protocol_sha256": "55dc4e59931d6f1dbc6379900291bf1a16e907116d57e196ba5d40af9646ee7e",
+  "smina_sha256": "51ddc911695df49db5ff52d0826a580171bf9a6ebd30547f92d2f844f59ad739",
+  "failures": []
+}

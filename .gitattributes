@@ -1,0 +1,6 @@
+# Keep the archived bytes and their checksums identical on Windows and Linux.
+A_TREM2/source/** -text
+A_TREM2/examples/** -text
+*.zip binary
+*.sh text eol=lf
+*.cmd text eol=crlf
