@@ -1,0 +1,3 @@
+candidate,control,result,balanced_complete,balanced_four,robust_four,favorable_polar_A2,favorable_carbonyl_A2,favorable_rmsd_A,favorable_coverage2A
+native_110,TREM2-12,MIXED,4,2,2,4,4,3,2
+native_102,TREM2-12,MIXED,4,3,1,4,4,4,3

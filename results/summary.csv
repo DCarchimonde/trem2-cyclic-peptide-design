@@ -1,0 +1,3 @@
+compound,site1,site2,rank_min,rank_max,ahead_of_median,beats_parent,beats_singles,lower_both,passes_omissions,added_20,loss_main,loss_loose,dominators
+native_102,3,10,1.0,32.0,5,8,7,7,2,0.041666666666666664,0.013888888888888888,0.013888888888888888,0
+native_110,6,10,1.0,35.0,4,8,6,6,0,0.08333333333333333,0.05555555555555555,0.06944444444444443,0

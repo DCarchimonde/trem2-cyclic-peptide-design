@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="243" viewBox="0 0 1060 243" role="img" aria-labelledby="title detail">
+<title id="title">TREM2-12 及两条候选的修饰位置</title>
+<desc id="detail">从 N 端向 C 端，Cys1 与 Cys11 由二硫键相连。110 修饰第 6、10 位，102 修饰第 3、10 位。</desc>
+<rect width="1060" height="243" fill="#F6F9FA" rx="13"/>
+<g font-family="Helvetica,Arial,sans-serif" font-size="20" text-anchor="middle" fill="#17384A">
+<path d="M180,56 V25 H550 M630,25 H1000 V56" fill="none" stroke="#97561E" stroke-width="2.6"/>
+<text x="590" y="32" font-weight="bold" font-size="19" fill="#8C521F">S–S</text>
+<text x="28" y="58" text-anchor="start" font-size="16" fill="#456373">N → C</text>
+<text text-anchor="middle" x="180" y="58" font-size="16" fill="#476274">1</text>
+<text text-anchor="middle" x="262" y="58" font-size="16" fill="#476274">2</text>
+<text text-anchor="middle" x="344" y="58" font-size="16" fill="#476274">3</text>
+<text text-anchor="middle" x="426" y="58" font-size="16" fill="#476274">4</text>
+<text text-anchor="middle" x="508" y="58" font-size="16" fill="#476274">5</text>
+<text text-anchor="middle" x="590" y="58" font-size="16" fill="#476274">6</text>
+<text text-anchor="middle" x="672" y="58" font-size="16" fill="#476274">7</text>
+<text text-anchor="middle" x="754" y="58" font-size="16" fill="#476274">8</text>
+<text text-anchor="middle" x="836" y="58" font-size="16" fill="#476274">9</text>
+<text text-anchor="middle" x="918" y="58" font-size="16" fill="#476274">10</text>
+<text text-anchor="middle" x="1000" y="58" font-size="16" fill="#476274">11</text>
+<path d="M180,41 V60 M1000,41 V60" stroke="#F6F9FA" stroke-width="24"/>
+<text text-anchor="middle" x="180" y="58" font-size="16" fill="#874B17">1</text>
+<text text-anchor="middle" x="1000" y="58" font-size="16" fill="#874B17">11</text>
+<text x="28" y="99" font-size="19" font-weight="bold" text-anchor="start">TREM2-12</text>
+<rect x="142" y="68" width="76" height="48" rx="5" fill="#F8EADC"/>
+<text text-anchor="middle" x="180" y="99" font-weight="500" fill="#754216">Cys</text>
+<rect x="224" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="262" y="99" font-weight="500" fill="#1D3C4D">Arg</text>
+<rect x="306" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="344" y="99" font-weight="500" fill="#1D3C4D">Lys</text>
+<rect x="388" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="426" y="99" font-weight="500" fill="#1D3C4D">Trp</text>
+<rect x="470" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="508" y="99" font-weight="500" fill="#1D3C4D">Ala</text>
+<rect x="552" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="590" y="99" font-weight="500" fill="#1D3C4D">Gln</text>
+<rect x="634" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="672" y="99" font-weight="500" fill="#1D3C4D">Asn</text>
+<rect x="716" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="754" y="99" font-weight="500" fill="#1D3C4D">Thr</text>
+<rect x="798" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="836" y="99" font-weight="500" fill="#1D3C4D">Glu</text>
+<rect x="880" y="68" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="918" y="99" font-weight="500" fill="#1D3C4D">Abu</text>
+<rect x="962" y="68" width="76" height="48" rx="5" fill="#F8EADC"/>
+<text text-anchor="middle" x="1000" y="99" font-weight="500" fill="#754216">Cys</text>
+<text x="28" y="154" font-size="23" font-weight="bold" text-anchor="start">110</text>
+<rect x="142" y="123" width="76" height="48" rx="5" fill="#F8EADC"/>
+<text text-anchor="middle" x="180" y="154" font-weight="500" fill="#754216">Cys</text>
+<rect x="224" y="123" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="262" y="154" font-weight="500" fill="#1D3C4D">Arg</text>
+<rect x="306" y="123" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="344" y="154" font-weight="500" fill="#1D3C4D">Lys</text>
+<rect x="388" y="123" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="426" y="154" font-weight="500" fill="#1D3C4D">Trp</text>
+<rect x="470" y="123" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="508" y="154" font-weight="500" fill="#1D3C4D">Ala</text>
+<rect x="552" y="123" width="76" height="48" rx="5" fill="#006D68"/>
+<text text-anchor="middle" x="590" y="141" font-size="13" fill="#DCFFF7">NMe</text>
+<text text-anchor="middle" x="590" y="162" font-weight="700" fill="#FFFFFF">Gln</text>
+<rect x="634" y="123" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="672" y="154" font-weight="500" fill="#1D3C4D">Asn</text>
+<rect x="716" y="123" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="754" y="154" font-weight="500" fill="#1D3C4D">Thr</text>
+<rect x="798" y="123" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="836" y="154" font-weight="500" fill="#1D3C4D">Glu</text>
+<rect x="880" y="123" width="76" height="48" rx="5" fill="#006D68"/>
+<text text-anchor="middle" x="918" y="141" font-size="13" fill="#DCFFF7">NMe</text>
+<text text-anchor="middle" x="918" y="162" font-weight="700" fill="#FFFFFF">Abu</text>
+<rect x="962" y="123" width="76" height="48" rx="5" fill="#F8EADC"/>
+<text text-anchor="middle" x="1000" y="154" font-weight="500" fill="#754216">Cys</text>
+<text x="28" y="209" font-size="23" font-weight="bold" text-anchor="start">102</text>
+<rect x="142" y="178" width="76" height="48" rx="5" fill="#F8EADC"/>
+<text text-anchor="middle" x="180" y="209" font-weight="500" fill="#754216">Cys</text>
+<rect x="224" y="178" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="262" y="209" font-weight="500" fill="#1D3C4D">Arg</text>
+<rect x="306" y="178" width="76" height="48" rx="5" fill="#006D68"/>
+<text text-anchor="middle" x="344" y="196" font-size="13" fill="#DCFFF7">NMe</text>
+<text text-anchor="middle" x="344" y="217" font-weight="700" fill="#FFFFFF">Lys</text>
+<rect x="388" y="178" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="426" y="209" font-weight="500" fill="#1D3C4D">Trp</text>
+<rect x="470" y="178" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="508" y="209" font-weight="500" fill="#1D3C4D">Ala</text>
+<rect x="552" y="178" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="590" y="209" font-weight="500" fill="#1D3C4D">Gln</text>
+<rect x="634" y="178" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="672" y="209" font-weight="500" fill="#1D3C4D">Asn</text>
+<rect x="716" y="178" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="754" y="209" font-weight="500" fill="#1D3C4D">Thr</text>
+<rect x="798" y="178" width="76" height="48" rx="5" fill="#E2EBF0"/>
+<text text-anchor="middle" x="836" y="209" font-weight="500" fill="#1D3C4D">Glu</text>
+<rect x="880" y="178" width="76" height="48" rx="5" fill="#006D68"/>
+<text text-anchor="middle" x="918" y="196" font-size="13" fill="#DCFFF7">NMe</text>
+<text text-anchor="middle" x="918" y="217" font-weight="700" fill="#FFFFFF">Abu</text>
+<rect x="962" y="178" width="76" height="48" rx="5" fill="#F8EADC"/>
+<text text-anchor="middle" x="1000" y="209" font-weight="500" fill="#754216">Cys</text>
+</g></svg>
